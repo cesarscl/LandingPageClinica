@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Agenda tu cita dental en Sonrisa Imperial."
+    />
+    <title>Sonrisa Imperial | Agenda tu cita dental</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero__image" aria-hidden="true"></div>
+        <div class="hero__overlay" aria-hidden="true"></div>
+
+        <header class="site-header" aria-label="Encabezado principal">
+          <a class="brand" href="#inicio" aria-label="Sonrisa Imperial">
+            <span class="brand__mark">SI</span>
+            <span>Sonrisa Imperial</span>
+          </a>
+          <a class="header-cta" href="#agenda">Agendar</a>
+        </header>
+
+        <div class="hero__content">
+          <div class="hero__copy">
+            <p class="eyebrow">Clinica dental privada</p>
+            <h1>Agenda tu cita dental con una experiencia clara y tranquila.</h1>
+            <p class="hero__lead">
+              En Sonrisa Imperial coordinamos tu primera evaluacion en minutos,
+              con atencion profesional y horarios pensados para tu rutina.
+            </p>
+            <div class="hero__actions">
+              <a class="primary-button" href="#agenda">Reservar una cita</a>
+              <a class="secondary-button" href="tel:+56224567890">Llamar ahora</a>
+            </div>
+          </div>
+
+          <form class="appointment-form" id="agenda">
+            <div>
+              <p class="form-kicker">Solicitud de agenda</p>
+              <h2>Cuentanos cuando quieres venir</h2>
+            </div>
+
+            <label>
+              Nombre completo
+              <input name="nombre" type="text" placeholder="Tu nombre" required />
+            </label>
+
+            <label>
+              Telefono
+              <input
+                name="telefono"
+                type="tel"
+                placeholder="+56 9 1234 5678"
+                required
+              />
+            </label>
+
+            <div class="form-grid">
+              <label>
+                Servicio
+                <select name="servicio" required>
+                  <option value="" selected disabled>Seleccionar</option>
+                  <option>Evaluacion inicial</option>
+                  <option>Limpieza dental</option>
+                  <option>Ortodoncia</option>
+                  <option>Estetica dental</option>
+                </select>
+              </label>
+
+              <label>
+                Horario
+                <select name="horario" required>
+                  <option value="" selected disabled>Preferido</option>
+                  <option>09:00</option>
+                  <option>11:30</option>
+                  <option>15:00</option>
+                  <option>17:30</option>
+                </select>
+              </label>
+            </div>
+
+            <label>
+              Fecha preferida
+              <input name="fecha" type="date" required />
+            </label>
+
+            <button class="submit-button" type="submit">Enviar solicitud</button>
+
+            <p class="form-note">
+              Te contactaremos para confirmar la disponibilidad exacta de la
+              cita.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="trust-bar" aria-label="Informacion de confianza">
+        <div>
+          <strong>45 min</strong>
+          <span>Evaluacion inicial</span>
+        </div>
+        <div>
+          <strong>Las Condes</strong>
+          <span>Atencion presencial</span>
+        </div>
+        <div>
+          <strong>Lun a Sab</strong>
+          <span>Horarios flexibles</span>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
